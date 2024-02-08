@@ -1,5 +1,9 @@
 # 🚀 Capabl Data Science & Python Projects Portfolio
 
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)
+![Status](https://img.shields.io/badge/Status-Active-green.svg)
+
 > A comprehensive collection of data science and machine learning projects 🔭Data Science & Python Projects Portfolio
 
 Welcome to my comprehensive Python projects repository showcasing data science,
