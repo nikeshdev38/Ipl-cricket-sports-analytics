@@ -145,5 +145,8 @@ collaborations!
 
 ---
 
+## 📝 License
+This project is open source and available under the [MIT License](LICENSE).
+
 **⭐ If you found these projects helpful, please consider giving this repository
 a star!**
